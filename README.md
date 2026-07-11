@@ -1,6 +1,6 @@
 # eventlens-js
 
-Browser analytics SDK for [EventLens](https://github.com/your-org/eventlens). Drop it in with a `<script>` tag or install via npm — auto-captures page views, clicks, form submits, errors, and page leave out of the box.
+Browser analytics SDK for [EventLens](https://github.com/ydv-ankit/eventlens). Drop it in with a `<script>` tag or install via npm — auto-captures page views, clicks, form submits, errors, and page leave out of the box.
 
 ## Installation
 
