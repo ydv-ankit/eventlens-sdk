@@ -40,7 +40,7 @@ That's it. Auto-capture starts immediately.
 ```ts
 const el = new EventLens({
   apiKey: "el_your_api_key",        // required — find this in your EventLens project settings
-  endpoint: "https://your-server",  // optional — defaults to http://localhost:8080
+  endpoint: "https://your-server",  // optional — defaults to https://api.eventlens.ankitydv.in
   autoCapture: {                    // optional — all true by default
     pageViews: true,
     buttons: true,

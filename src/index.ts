@@ -13,12 +13,12 @@ export interface AutoCaptureConfig {
   pageLeave: boolean;
 }
 
-const DEFAULT_ENDPOINT = "http://localhost:8080";
+const DEFAULT_ENDPOINT = "https://api.eventlens.ankitydv.in";
 
 export interface EventLensConfig {
   /** API key for your EventLens project. */
   apiKey: string;
-  /** Base URL of your EventLens server. Defaults to http://localhost:8080. */
+  /** Base URL of your EventLens server. Defaults to https://api.eventlens.ankitydv.in. */
   endpoint?: string;
   /**
    * Auto-capture settings. Pass `false` to disable all auto-capture,
