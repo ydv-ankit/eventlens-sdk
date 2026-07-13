@@ -1,6 +1,6 @@
 {
   "name": "eventlens-js",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "EventLens browser SDK — track events with a single line",
   "main": "dist/eventlens.cjs.js",
   "module": "dist/eventlens.esm.js",
